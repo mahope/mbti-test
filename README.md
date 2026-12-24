@@ -60,6 +60,12 @@ Projektet inkluderer en `nixpacks.toml` fil der automatisk:
 - Bygger projektet med `npm run build`
 - Starter produktionsserveren med `npm start`
 
+## Statistik
+
+Sidevisninger tælles i vores egen Umami (stats.mahoje.dk) uden cookies. Opsætningen ligger i `lib/umami.ts`
+og er kun aktiv i produktion på mbti.holstjensen.nu og test.holstjensen.nu. Svar og resultat må aldrig sendes med;
+siden `/privatliv` lover det.
+
 ## Licens
 
 MIT
