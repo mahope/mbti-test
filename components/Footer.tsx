@@ -14,12 +14,20 @@ export function Footer() {
               mahope.dk
             </a>
           </p>
-          <a
-            href="/typer"
-            className="text-sm text-indigo-600 hover:text-indigo-700 font-medium"
-          >
-            Se alle personlighedstyper →
-          </a>
+          <div className="flex gap-4">
+            <a
+              href="/privatliv"
+              className="text-sm text-indigo-600 hover:text-indigo-700 font-medium"
+            >
+              Privatliv
+            </a>
+            <a
+              href="/typer"
+              className="text-sm text-indigo-600 hover:text-indigo-700 font-medium"
+            >
+              Se alle personlighedstyper →
+            </a>
+          </div>
         </div>
       </div>
     </footer>
