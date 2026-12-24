@@ -16,8 +16,9 @@ export default function Privatliv() {
         </p>
         <h2 className="text-xl font-semibold text-gray-900">Besøgsstatistik</h2>
         <p>
-          Vi tæller besøg med Umami, som vi selv driver på en server i EU. Der sættes ingen cookies. IP-adressen bruges
-          til at finde land, region og by og til at skelne besøg inden for samme døgn, men den gemmes ikke i statistikken.
+          Vi tæller besøg med Umami, som vi selv driver på en server i EU. Der sættes ingen cookies. IP-adressen
+          bruges til at finde land, region og by, som gemmes i statistikken, og til at skelne besøg inden for samme
+          døgn. Selve IP-adressen gemmes ikke i statistikken.
         </p>
         <h2 className="text-xl font-semibold text-gray-900">Hvem står bag</h2>
         <p>
